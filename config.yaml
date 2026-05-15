@@ -1,0 +1,17 @@
+
+filters:
+  - makita
+  - bosch
+  - loungeset
+  - tuin
+  - grasmaaier
+  - hogedrukreiniger
+  - vijver
+  - heggenschaar
+  - terrasheater
+  - tuinmeubels
+  - gratis
+  - moet weg
+
+deal_threshold_percent: 40
+poll_interval_minutes: 10
